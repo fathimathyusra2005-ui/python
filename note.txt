@@ -1,0 +1,26 @@
+w3schools
+geeksforgeeks
+
+python features:-
+  general purpose programming language.
+  interpreted programming language.
+  dynamically typed.
+  simple and easy to learn
+  oop
+
+type casting :-
+   converting type
+
+collections of datatypes:-
+   heterogenous elements
+ list [] -ordered, allow duplicates,mutable
+ set {} - unordered, unique, mutable.
+ dict {key : value} - key must be unique,mutable
+ tuple () - ordered,allow duplicates,immutable
+  
+immutable;-
+  string, tuple, int
+
+Array:-
+  homogenous elements
+  
