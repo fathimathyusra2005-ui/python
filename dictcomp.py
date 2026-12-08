@@ -33,7 +33,7 @@
 
 
 
-#Create a dictionary mapping numbers 1–20 to their cubes.
+# Create a dictionary mapping numbers 1–20 to their cubes.
 
 # a = {i: i**3 for i in range(1, 21)}
 
@@ -54,13 +54,15 @@
 
 #Create a dictionary mapping a word to its reversed form.
 
+
+
 #Convert list of tuples to dict but skip tuples with None.
 
-a = [(1, "Alice"), (2, None), (3, "Charlie"), (4, None)]
+# a = [(1, "Alice"), (2, None), (3, "Charlie"), (4, None)]
 
-b = {i: j for i, j in a if i is not None and j is not None}
+# b = {i: j for i, j in a if i is not None and j is not None}
 
-print(b)
+# print(b)
 
 #Build a dictionary of items and prices with discount applied.
 
@@ -144,14 +146,22 @@ print(b)
 
 #Create a dictionary mapping student names to pass/fail by marks.
 
-marks = {
-    "Alice": 85,
-    "Bob": 35,
-    "Charlie": 75,
-    "David": 28,
-    "Emma": 60
-}
+# marks = {
+#     "Alice": 85,
+#     "Bob": 35,
+#     "Charlie": 75,
+#     "David": 28,
+#     "Emma": 60
+# }
 
-result = {i: "Pass" if j >= 40 else "Fail" for i, j in marks.items()}
+# result = {i: "Pass" if j >= 40 else "Fail" for i, j in marks.items()}
 
-print(result)
+# print(result)
+
+
+
+a = {"a":1,"b":"yusra","c":21,"d":"Futura labs"}
+
+b = {i:j for i,j in a.items() if isinstance(j,str)}
+
+print(b)
